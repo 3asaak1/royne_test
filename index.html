@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECサイト 商品サンプルページ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #eeeeee;
+      font-family: Arial, sans-serif;
+    }
+
+    .gallery {
+      width: min(1400px, 100%);
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .item {
+      margin: 0;
+      background: transparent;
+    }
+
+    .item img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="gallery">
+    <figure class="item"><img src="0008_700*600_350dpi.jpg" alt="商品画像 0008" /></figure>
+    <figure class="item"><img src="0012_700*600_350dpi.jpg" alt="商品画像 0012" /></figure>
+    <figure class="item"><img src="0031_700*600_350dpi.jpg" alt="商品画像 0031" /></figure>
+    <figure class="item"><img src="0033_700*600_350dpi.jpg" alt="商品画像 0033" /></figure>
+    <figure class="item"><img src="0042_700*600_350dpi.jpg" alt="商品画像 0042" /></figure>
+    <figure class="item"><img src="0073_700*600_350dpi.jpg" alt="商品画像 0073" /></figure>
+    <figure class="item"><img src="0083_700*600_350dpi.jpg" alt="商品画像 0083" /></figure>
+    <figure class="item"><img src="0107_700*600_350dpi.jpg" alt="商品画像 0107" /></figure>
+    <figure class="item"><img src="0114_700*600_350dpi.jpg" alt="商品画像 0114" /></figure>
+    <figure class="item"><img src="0122_700*600_350dpi.jpg" alt="商品画像 0122" /></figure>
+  </main>
+</body>
+</html>
